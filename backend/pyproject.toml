@@ -1,0 +1,32 @@
+[project]
+name = "travel-planner-backend"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic-settings",
+    "httpx",
+    "openai",
+    "google-genai",
+    "groq",
+    "anthropic",
+    "sqlalchemy",
+    "aiosqlite",
+    "PyJWT",
+    "pwdlib[argon2]",
+    "email-validator",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "ruff",
+    "utcp",
+    "utcp-http",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
